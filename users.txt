@@ -1,0 +1,5 @@
+# username,fullname,email,groups
+username,fullname,email,groups
+somchai,Somchai Jaidee,somchai@example.com,staff;developers
+suda,Suda Rakdee,suda@example.com,staff
+manee,Manee Meesuk,manee@example.com,
